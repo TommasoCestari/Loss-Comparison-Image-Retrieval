@@ -1,13 +1,13 @@
 # Loss Comparison for Image Retrieval Challenge
 
-## 📖 Description
+## Description
 
 This project was developed for a facial image retrieval challenge. The goal is to evaluate the impact of different loss functions (**ArcFace**, **Triplet Loss**, **CLIP Loss**, **Contrastive Loss**) in face retrieval scenarios. All experiments use the **CLIP ViT-B/32** backbone, enhanced with a projection head. The analysis aims to identify the most effective loss for optimizing retrieval performance and robustness to data variation.  
 For more details, see the [paper.pdf](paper.pdf).
 
 ---
 
-## 📊 Loss Comparison Table
+## Loss Comparison Table
 
 The following table summarizes the main training settings and results for each loss function:
 
@@ -30,7 +30,7 @@ The following table summarizes the main training settings and results for each l
 
 ---
 
-## 🧠 Model Overview
+## Model Overview
 
 - **CLIP + Projection Head:**  
   The backbone is CLIP ViT-B/32, followed by a projection head (MLP) to learn discriminative embeddings.
@@ -47,7 +47,7 @@ The following table summarizes the main training settings and results for each l
 
 ---
 
-## 🏋️‍♂️ Training Details
+## Training Details
 
 - **Data Augmentation:**  
   Random crop, horizontal flip, color jitter, resize.
@@ -59,7 +59,7 @@ The following table summarizes the main training settings and results for each l
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### 1. Clone the repository
 ```bash
@@ -89,7 +89,7 @@ Check each folder for specific configuration options.
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 Loss_Comparison_for_Image_Retrival_Challenge/
@@ -98,8 +98,6 @@ Loss_Comparison_for_Image_Retrival_Challenge/
 ├── clip_Triplet/        # Triplet loss implementation & experiments
 ├── siamese_network/     # Siamese and contrastive loss architectures
 ├── data/                # Processed datasets
-├── data_original/       # Original datasets
-├── data_analysis/       # Data analysis scripts/notebooks
 ├── utilities/           # Utility functions and scripts
 ├── paper.pdf            # Project paper/report
 ├── requirements.txt     # Python dependencies
