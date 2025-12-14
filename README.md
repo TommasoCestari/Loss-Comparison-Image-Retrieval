@@ -106,7 +106,7 @@ Loss_Comparison_for_Image_Retrival_Challenge/
 
 ---
 
-## 🚀 Main Commands
+## Main Commands
 
 - **Training with ArcFace:**  
   `cd clip_ArcFace && python train.py`
@@ -119,24 +119,3 @@ Loss_Comparison_for_Image_Retrival_Challenge/
 - **Evaluation:**  
   Check each folder for evaluation scripts and usage examples.
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome!  
-To participate:
-
-1. Fork the project.
-2. Create a feature branch (`git checkout -b feature/new-feature`).
-3. Commit your changes.
-4. Open a pull request describing your changes.
-
----
-
-## 📄 License
-
-This project is released under the [MIT](LICENSE) license.
-
----
-
-*Note: The directory listing above may be incomplete. See the [full repository on GitHub](https://github.com/CrispyCocaBoy/Loss_Comparison_for_Image_Retrival_Challenge/tree/master/) for all files and folders.*
